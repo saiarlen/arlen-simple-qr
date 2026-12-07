@@ -1,14 +1,16 @@
 <?php
 /*
    Plugin Name: Simple QR
-   Plugin URI: https://www.arlencode.com
-   description: Now you can generate QR codes for any text, mobile, email and many more with ease.
-   Version: 1.0.0
+   Plugin URI: https://www.saiarlen.com
+   Description: Now you can generate QR codes for any text, mobile, email and many more with ease.
+   Version: 1.1.0
+   Requires at least: 5.8
+   Requires PHP: 7.4
    Author: Saiarlen
-   Author URI: http://www.saiarlen.com
+   Author URI: https://www.saiarlen.com
    License: GPL v2 or later
-   License URI:       https://www.gnu.org/licenses/gpl-2.0.html
-   Text Domain:       arlen-simple-qr
+   License URI: https://www.gnu.org/licenses/gpl-2.0.html
+   Text Domain: arlen-simple-qr
    */
    /*
    Simple QR is free software: you can redistribute it and/or modify
@@ -35,7 +37,6 @@ class AlmsAsqSetup
 	public function __construct()
 	{
 		require_once plugin_dir_path( __FILE__ ) . 'inc/asq-init.php';
-      require_once plugin_dir_path( __FILE__ ) . 'inc/asq-admin-css.php';
 	}
 	
 }
@@ -45,7 +46,7 @@ if(class_exists('AlmsAsqSetup'))
 	$alms_class = new AlmsAsqSetup();
 }
 
-if(class_exists('AlmsAwpBootup')){
-	 new AlmsAsqBootup();
+if ( class_exists( 'AlmsAsqBootup' ) ) {
+	new AlmsAsqBootup();
 }
 

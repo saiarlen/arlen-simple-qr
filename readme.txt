@@ -1,26 +1,29 @@
 === Simple QR ===
 Contributors: saiarlen
-Donate link: https://www.arlencode.com/
-Tags: Elementor, Page Builder, QR, qr generator, tools
-Requires at least: 4.7
-Tested up to: 5.8
-Requires PHP: 5.6
-Stable tag: 1.0.0
+Donate link: https://www.saiarlen.com/
+Tags: qr, qr code, qr generator, gutenberg, wifi qr, tools
+Requires at least: 5.8
+Tested up to: 7.1
+Requires PHP: 7.4
+Stable tag: 1.1.0
 License: GPLv2
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Now you can generate QR codes for any text, mobile, email and many more with ease.
 
 == Description ==
-It is a niche tool that is used to generate different types of QR Codes. Depending on your purpose, you can use our generator to create QR Codes.
+Simple QR is a lightweight, fast WordPress plugin to generate customizable QR codes via a **Gutenberg Block** or the `[qrsimple]` **shortcode**.
 
-Basic usage: Just use below shortcode
+**Features:**
+* **Simple QR Gutenberg Block** with live sidebar preview in the Block Editor.
+* **Interactive Shortcode Builder** under **Tools → Simple QR** with live preview, one-click shortcode copy, and PNG download.
+* **Multiple QR Types:** Plain Text, Website URL, **Current Page URL (`current_url="1"`)**, Email, Phone Call, SMS, and **Wi-Fi Network** (`WPA`/`WEP`/`nopass`).
+* **Full Customization:** Size, foreground & background hex colors, quiet-zone border, error correction level (`L`/`M`/`Q`/`H`), alt/title text, and custom CSS class.
 
+Basic shortcode usage:
+`[qrsimple]My text here[/qrsimple]`
 
-`[qrsimple] My text here[/qrsimple]`
-
-
-**You can find more option in plugin page `tools->Simple QR` tab.**
+**Open `Tools → Simple QR` in WordPress Admin for the interactive builder and full reference.**
 
 
 == Installation ==
@@ -55,8 +58,17 @@ A. Yes! supports
 
 
 == Changelog ==
-1.0.0
+= 1.1.0 =
+* Added the **Simple QR** Gutenberg block (`arlen-simple-qr/qr-code`) with live Block Editor preview.
+* Redesigned **Tools → Simple QR** with a native WordPress Admin UI, interactive shortcode builder, live preview, copy button, and PNG download.
+* Added foreground color (`color`), **Current Page URL** (`current_url="1"`), and Wi-Fi network QR (`wifi`, `wifi_pass`, `wifi_auth`, `wifi_hidden`) support.
+* Replaced retired Google Charts QR API with HTTPS QR Server API.
+* Fixed bootstrap class instantiation typo (`AlmsAsqBootup`) and `[qrsimple text="..."]` attribute handling.
+* Added proper output escaping and verified compatibility with WordPress 7.1 and PHP 7.4–8.5.
+
+= 1.0.0 =
 11/11/2021 Initial release.
 
 == Upgrade Notice ==
-It is the Initial Plugin Version
+= 1.1.0 =
+Major update: adds a Gutenberg block, redesigned interactive builder UI, Wi-Fi & color QR support, replaces the retired Google Charts QR API, and adds WordPress 7.1 & PHP 8+ compatibility.
