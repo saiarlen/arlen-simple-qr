@@ -1,7 +1,7 @@
 === Simple QR ===
 Contributors: saiarlen
 Donate link: https://www.saiarlen.com/
-Tags: qr, qr code, qr generator, gutenberg, wifi qr, tools
+Tags: qr, qr code, qr generator, gutenberg, wifi qr
 Requires at least: 5.8
 Tested up to: 7.1
 Requires PHP: 7.4
